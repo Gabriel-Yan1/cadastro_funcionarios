@@ -43,11 +43,10 @@ Servidor PostgreSQL instalado.
 Extensão PDO para PostgreSQL (pdo_pgsql) ativada no seu php.ini.
 
 ## 2. Configurando o Banco de Dados
-Rode o script abaixo no seu gerenciador PostgreSQL (pgAdmin, DBeaver, etc.):
+Rode o script abaixo no seu gerenciador PostgreSQL (pgAdmin):
 ```text
 SQL
 CREATE DATABASE sistema_funcionarios;
-\c sistema_funcionarios;
 
 CREATE TABLE usuarios (
     id SERIAL PRIMARY KEY,
